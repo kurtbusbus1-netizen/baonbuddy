@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "BaonBuddy",
+    "slug": "baonbuddy",
+    "version": "1.8.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kurt.baonbuddy"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0C10",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.kurt.baonbuddy"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "BaonBuddy",
+      "themeColor": "#0A0B0E"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
